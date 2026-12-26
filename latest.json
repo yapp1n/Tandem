@@ -1,4 +1,4 @@
 {
-  "info": "{\"file\":\"Tandem-0.4.3.zip\",\"news\":[\"Connecting works in more homes: Tandem picks another port when one is taken, keeps the way in open while you wait, and keeps trying for 30 minutes.\",\"Tandem can ask Windows to let it through the firewall.\"],\"sha256\":\"a0f6c06fa989a977d34d833968a0b45ba8224d7c919c70c822ae607f1f57e374\",\"size\":4648754,\"version\":\"0.4.3\"}",
-  "sig": "9hO+D0ssNgXxliLCqsvzHWpEIGhz6y3LH6ogbVFOZZth7qXRgG5zbO8OpuHCwhPb18ZG4kQ/cxipic9JDYNPAQ=="
+  "info": "{\"file\":\"Tandem-0.4.5.zip\",\"news\":[\"Trades in Platinum, HeartGold and SoulSilver: Tandem now waits for the moment when every Pokémon's data is whole.\"],\"sha256\":\"83f956584a0f30473d8a7f9f45dc4b4480a9182513dae43ad71c44805293cc42\",\"size\":4651522,\"version\":\"0.4.5\"}",
+  "sig": "fb+ggyI2MiWvxo/xwJZ+vjTWdX132X/HgraLO7gLwBxDXDqrxh5I4AX/xgmeRNHzW93mcr6r+O2MMjkC5ZJIDg=="
 }
