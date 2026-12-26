@@ -1,4 +1,4 @@
 {
-  "info": "{\"file\":\"Tandem-0.4.2.zip\",\"news\":[\"Three saves for every game: continue one, start a new one, or delete one.\",\"The host can turn the items and money menu on or off for both of you.\",\"New versions arrive with the Update button. No more files to send.\",\"The log says more about the connection.\"],\"sha256\":\"eb3fa8ab6137e7d79836286d3ce51b453b69105318eb512e00b418744c21d2d8\",\"size\":4634319,\"version\":\"0.4.2\"}",
-  "sig": "Oe1TMLbToEJEPGguv7SKPHZ+FfvFyLwqY6PudVJ+wm3seSsiGUgq/z+x0VmXQzmWrsRs+aSUOub06Gqu2bAEDw=="
+  "info": "{\"file\":\"Tandem-0.4.3.zip\",\"news\":[\"Connecting works in more homes: Tandem picks another port when one is taken, keeps the way in open while you wait, and keeps trying for 30 minutes.\",\"Tandem can ask Windows to let it through the firewall.\"],\"sha256\":\"a0f6c06fa989a977d34d833968a0b45ba8224d7c919c70c822ae607f1f57e374\",\"size\":4648754,\"version\":\"0.4.3\"}",
+  "sig": "9hO+D0ssNgXxliLCqsvzHWpEIGhz6y3LH6ogbVFOZZth7qXRgG5zbO8OpuHCwhPb18ZG4kQ/cxipic9JDYNPAQ=="
 }
