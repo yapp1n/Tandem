@@ -46,8 +46,8 @@ of saves you care about.
 
 ## What Tandem sends
 
-There is no Tandem server, and Tandem sends its maker nothing. It does use the
-internet for this:
+The only Tandem server is the one with the updates, and Tandem sends its maker
+nothing about you or your games. It does use the internet for this:
 
 - **Your friend's computer:** your two Tandems connect directly and encrypted,
   so you can see each other's internet address. Your friend gets the name you
@@ -58,8 +58,10 @@ internet for this:
   Tandems can find each other. Only someone with your JOIN code can read it.
 - **Google and Cloudflare:** their public servers tell Tandem your own internet
   address.
-- **GitHub and the makers of other programs:** Tandem looks here for updates, and
-  downloads the programs it needs from their own pages.
+- **Tandem's update server, updates.yccorals.xyz:** Tandem looks there for
+  updates and downloads them from there. The maker of Tandem runs it.
+- **GitHub and the makers of other programs:** Tandem downloads the programs it
+  needs from their own pages.
 
 Each of these services sees your internet address, as any website does.
 
